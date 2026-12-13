@@ -19,7 +19,7 @@ The lab's official instructions describe two ways to do this module: Project Mod
 
 A password-protected PDF doesn't store your password directly — it stores a hash of it. Cracking it means generating the hash of every word in a wordlist and checking it against the PDF's stored hash until one matches. That's a dictionary attack, and it's the same basic idea John the Ripper uses — the Networkwalk's tool just does it in the browser instead of the terminal.
 
-The two tools work together:
+The two tools work, together:
 
 1. **Hash Calculator** — upload the locked PDF, it extracts the PDF's password hash in the `$pdf$...` format (the same format tools like pdf2john/hashcat use).
 2. **Password Cracker** — paste that hash in, pick a wordlist, and it tries each word until it finds a match.
